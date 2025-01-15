@@ -10,14 +10,14 @@ on:
   #     - cicd
 
 jobs:
-  Continues-Integration_build_and_push:
+  Continuous-Integration_build_and_push:
     runs-on: ubuntu-latest
 
     steps:
     - name: Checkout repository
       uses: actions/checkout@v3
       with:
-        repository: digitalwitchdemo/main_bank_app_frontend
+        repository: vincegwu/berry-bankapp-frontend-deployment
         ref: main
          
          
@@ -38,9 +38,9 @@ jobs:
       run: rm -rf ./*
 
       
-  Continues-Deployment:
+  Continuous-Deployment:
     runs-on: ubuntu-latest
-    needs: Continues-Integration_build_and_push
+    needs: Continuous-Integration_build_and_push
   
     steps:
       - name: Checkout
@@ -49,7 +49,7 @@ jobs:
       - name: Update the kubernetes Deployment file. 
         run: |
           cat deployment/deploy.yaml
-          sed -i "s+supportcloud160/bank-app-frontend:.*+supportcloud160/bank-app-frontend:${{ github.run_number }}+g" deployment/deploy.yaml
+          sed -i "s+berrycloud7160/bank-app-frontend:.*+berrycloud7/bank-app-frontend:${{ github.run_number }}+g" deployment/deploy.yaml
           cat deployment/deploy.yaml
           
       - name: Authenticate to GCP

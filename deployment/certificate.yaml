@@ -7,7 +7,7 @@ spec:
   issuerRef:
     name: letsencrypt-prod
     kind: ClusterIssuer
-  commonName: bank.cloudwitches.online
+  commonName: bank.berryexcel.online
   dnsNames:
-    - bank.cloudwitches.online
-    - bankapi.cloudwitches.online
+    - bank.berryexcel.online
+    - bankapi.berryexcel.online

@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: frontend-banking-container
-        image: supportcloud160/bank-app-frontend:b219162  # Replace this with your Docker image name
+        image: berrycloud7/bank-app-frontend:b219162  # Replace this with your Docker image name
         ports:
         - containerPort: 3000 # Replace with your app's port if necessary
         env:
