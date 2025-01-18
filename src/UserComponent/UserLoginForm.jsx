@@ -13,7 +13,7 @@ const UserLoginForm = () => {
   };
 
   const loginAction = (e) => {
-    fetch("/api/user/login", { //"https://bankapi.berryexcel.online/api/user/login", {
+    fetch("https://bank.berryexcel.online/api/user/login", {
       method: "POST",
       headers: {
         Accept: "application/json",

@@ -143,7 +143,7 @@ const AdminRegisterForm = () => {
   };
 
   const loginAction = (e) => {
-    fetch("api/user/admin/register", { //"https://bankapi.berryexcel.online/api/user/admin/register", {
+    fetch("https://bank.berryexcel.online/api/user/admin/register", {
       method: "POST",
       headers: {
         Accept: "application/json",

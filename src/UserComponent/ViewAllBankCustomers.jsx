@@ -21,7 +21,7 @@ const ViewAllBankCustomers = () => {
 
   const retrieveBankAllCustomerByName = async () => {
     const response = await axios.get(
-      "https://bankapi.berryexcel.online/api/user/all/customer/search?" +
+      "https://bank.berryexcel.online/api/user/all/customer/search?" +
         "customerName=" +
         customerName,
       {
@@ -36,7 +36,7 @@ const ViewAllBankCustomers = () => {
 
   const retrieveAllCustomers = async () => {
     const response = await axios.get(
-      "https://bankapi.berryexcel.online/api/user/fetch/role?role=CUSTOMER",
+      "https://bank.berryexcel.online/api/user/fetch/role?role=CUSTOMER",
       {
         headers: {
           Authorization: "Bearer " + admin_jwtToken, // Replace with your actual JWT token
@@ -81,7 +81,7 @@ const ViewAllBankCustomers = () => {
     updateUserStatusRequest.userId = userId;
     updateUserStatusRequest.status = "Active";
 
-    fetch("/api/user/update/status", {  //"https://bankapi.berryexcel.online/api/user/update/status", {
+    fetch("https://bank.berryexcel.online/api/user/update/status", {
       method: "POST",
       headers: {
         Accept: "application/json",
@@ -148,7 +148,7 @@ const ViewAllBankCustomers = () => {
     updateUserStatusRequest.userId = userId;
     updateUserStatusRequest.status = "Deactivated";
 
-    fetch("/api/user/update/status", {  //"https://bankapi.berryexcel.online/api/user/update/status", {
+    fetch("https://bank.berryexcel.online/api/user/update/status", {
       method: "POST",
       headers: {
         Accept: "application/json",

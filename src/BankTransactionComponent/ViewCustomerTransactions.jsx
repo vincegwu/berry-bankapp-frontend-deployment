@@ -29,7 +29,7 @@ const ViewCustomerTransactions = () => {
 
   const retrieveAllTransactions = async () => {
     const response = await axios.get(
-      "https://bankapi.berryexcel.online/api/bank/transaction/history?userId=" +
+      "https://bank.berryexcel.online/api/bank/transaction/history?userId=" +
         customer.id,
       {
         headers: {

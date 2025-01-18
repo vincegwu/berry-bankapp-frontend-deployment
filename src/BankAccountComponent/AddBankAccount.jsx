@@ -27,7 +27,7 @@ const AddBankAccount = () => {
   };
 
   const saveAccount = (e) => {
-    fetch("https://bankapi.berryexcel.online/api/bank/account/add", {
+    fetch("https://bank.berryexcel.online/api/bank/account/add", {
       method: "POST",
       headers: {
         Accept: "application/json",

@@ -46,7 +46,7 @@ const UserRegister = () => {
       jwtToken = sessionStorage.getItem("admin-jwtToken"); // Use admin's JWT token for bank register
     }
 
-    fetch("/api/user/register", {  // "https://bankapi.berryexcel.online/api/user/register", {
+    fetch("https://bank.berryexcel.online/api/user/register", {
       method: "POST",
       headers: {
         Accept: "application/json",
