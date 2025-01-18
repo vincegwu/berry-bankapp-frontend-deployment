@@ -3,4 +3,4 @@ kind: ConfigMap
 metadata:
   name: bank-frontend-config
 data:
-  REACT_APP_API_URL: https://bankapi.berryexcel.online
+  REACT_APP_API_URL: https://bank.berryexcel.online

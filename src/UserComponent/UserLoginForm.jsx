@@ -13,7 +13,7 @@ const UserLoginForm = () => {
   };
 
   const loginAction = (e) => {
-    fetch("https://bankapi.berryexcel.online/api/user/login", {
+    fetch("/api/user/login", { //"https://bankapi.berryexcel.online/api/user/login", {
       method: "POST",
       headers: {
         Accept: "application/json",
@@ -76,7 +76,7 @@ const UserLoginForm = () => {
               });
             }
           } else {
-            console.log("Didn't got success response");
+            console.log("Didn't get success response");
             toast.error("It seems server is down", {
               position: "top-center",
               autoClose: 1000,

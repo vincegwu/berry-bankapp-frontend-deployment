@@ -87,7 +87,7 @@ const ViewBankCustomers = () => {
     updateUserStatusRequest.userId = userId;
     updateUserStatusRequest.status = "Active";
 
-    fetch("https://bankapi.berryexcel.online/api/user/update/status", {
+    fetch("/api/user/update/status", { //"https://bankapi.berryexcel.online/api/user/update/status", {
       method: "POST",
       headers: {
         Accept: "application/json",
@@ -155,7 +155,7 @@ const ViewBankCustomers = () => {
     updateUserStatusRequest.userId = userId;
     updateUserStatusRequest.status = "Deactivated";
 
-    fetch("https://bankapi.berryexcel.online/api/user/update/status", {
+    fetch("/api/user/update/status", {  //"https://bankapi.berryexcel.online/api/user/update/status", {
       method: "POST",
       headers: {
         Accept: "application/json",

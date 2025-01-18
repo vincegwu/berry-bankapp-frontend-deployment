@@ -2,6 +2,7 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: bank-ingress
+  namespace: default
   labels:
     name: bank-ingress
     
@@ -9,27 +10,36 @@ spec:
   tls:
     - hosts:
         - bank.berryexcel.online
-        - bankapi.berryexcel.online
+        #- bankapi.berryexcel.online
       secretName: bank-tls-secret
   ingressClassName: nginx
   rules:
   - host: bank.berryexcel.online
     http:
       paths:
-      - path: /
+      - path: / # For all paths to the frontend
         pathType: Prefix
         backend:
           service:
             name: bank-frontend-service
             port: 
-              number: 3000
-  - host: bankapi.berryexcel.online
-    http:
-      paths:
-      - path: /
+              number: 80 # Frontend service port
+
+      - path: /api # For requests to the backend API
         pathType: Prefix
         backend:
           service:
             name: bank-backend-service
-            port: 
-              number: 8080
+            port:
+              number: 8080 # Backend service port
+
+  # - host: bankapi.berryexcel.online
+  #   http:
+  #     paths:
+  #     - path: /
+  #       pathType: Prefix
+  #       backend:
+  #         service:
+  #           name: bank-backend-service
+  #           port: 
+  #             number: 8080
