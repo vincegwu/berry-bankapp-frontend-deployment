@@ -12,8 +12,6 @@ spec:
       labels:
         app: frontend-banking
     spec:
-      #imagePullSecrets:
-      #- name: regcred
       containers:
       - name: frontend-banking-container
         image: berrycloud7/bank-app-frontend:b219162  # Replace this with your Docker image name
