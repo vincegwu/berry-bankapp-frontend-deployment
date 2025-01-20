@@ -86,4 +86,4 @@ jobs:
             kubectl delete secret letsencrypt-prod -n cert-manager || true
           #  kubectl apply -f certificate.yaml -n default #Ensure correct namespace
           #  kubectl describe certificate cert-certificate
-          # kubectl apply -f clusterissuer.yaml
+          
