@@ -23,7 +23,7 @@ spec:
           service:
             name: bank-frontend-service
             port: 
-              number: 8080 # Frontend service port
+              number: 80 # Frontend service port
 
       - path: /api # For requests to the backend API
         pathType: Prefix
