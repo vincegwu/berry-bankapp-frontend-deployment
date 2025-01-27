@@ -17,7 +17,7 @@ spec:
   - host: bank.berryexcel.online
     http:
       paths:
-      - path: / # For all paths to the frontend
+      - path: / # For all paths to the frontends
         pathType: Prefix
         backend:
           service:
