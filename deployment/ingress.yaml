@@ -3,6 +3,9 @@ kind: Ingress
 metadata:
   name: bank-ingress
   namespace: default
+  annotations: 
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+    acme.cert-manager.io/http01-edit-in-place: "true"
   labels:
     name: bank-ingress
     
@@ -10,7 +13,6 @@ spec:
   tls:
     - hosts:
         - bank.berryexcel.online
-        #- bankapi.berryexcel.online
       secretName: bank-tls-secret
   ingressClassName: nginx
   rules:
