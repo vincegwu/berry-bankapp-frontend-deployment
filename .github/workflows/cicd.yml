@@ -5,7 +5,7 @@ on:
   push:
     branches:
       - main
-  # pull_request:
+  # pull_requests:
   #   branches:
   #     - cicd
 
@@ -99,5 +99,5 @@ jobs:
             status: ${{ job.status }}
             steps: ${{ toJson(steps) }}
             channel: '#gke-kubernetes-alert'
-            if: always()
+        if: always()
           
